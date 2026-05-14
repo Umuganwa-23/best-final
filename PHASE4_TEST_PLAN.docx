@@ -1,0 +1,158 @@
+# PHASE 4 — Software Test Plan
+
+
+# What your Phase 4 should contain:
+
+# STEP 1 — Introduction
+
+The purpose of this software test plan is to define the testing strategy, objectives, methods, tools, and responsibilities for the Skill Connect platform. The testing process ensures that the application functions correctly, securely, reliably, and efficiently before deployment.
+
+The Skill Connect platform allows clients to search and book local service providers such as plumbers, electricians, tutors, mechanics, and designers. The testing process verifies that all modules work correctly for clients, providers, and administrators.
+
+
+# STEP 2 — Objectives of Testing
+
+
+The objectives of testing are:
+
+- To verify that all system modules function correctly
+- To validate user inputs and authentication
+- To ensure proper communication between frontend and backend
+- To identify and fix bugs before deployment
+- To test system usability and responsiveness
+- To verify booking and review functionalities
+- To ensure role-based access control works properly
+
+# STEP 3 — Scope of Testing
+
+
+Modules to be tested include:
+
+1. User Registration
+2. User Login
+3. Service Search
+4. Service Booking
+5. Reviews and Ratings
+6. Provider Dashboard
+7. Admin Dashboard
+8. Profile Management
+9. API Integration
+10. Database Operations
+11. Dockerized Deployment
+
+
+
+# STEP 4 — Types of Testing
+
+
+
+| Testing Type        | Description                               |
+| ------------------- | ----------------------------------------- |
+| Unit Testing        | Testing individual components and methods |
+| Integration Testing | Testing frontend-backend communication    |
+| System Testing      | Testing the complete application          |
+| Functional Testing  | Verifying application features            |
+| Validation Testing  | Testing form validations                  |
+| UI Testing          | Testing responsiveness and interface      |
+| Security Testing    | Testing authentication and access control |
+| Performance Testing | Testing response speed                    |
+
+
+
+# STEP 5 — Testing Environment
+
+
+Frontend:
+- React.js
+- Vite
+- VS Code
+
+Backend:
+- Spring Boot
+- Java 17
+- Maven
+
+Database:
+- PostgreSQL
+
+Testing Tools:
+- Postman
+- Browser Developer Tools
+- Docker Desktop
+- GitHub
+
+Operating System:
+- Windows 11
+
+
+# STEP 6 — Test Cases (VERY IMPORTANT)
+
+Create a table.
+
+
+| Test ID | Module       | Test Scenario                | Expected Result              | Status |
+| ------- | ------------ | ---------------------------- | ---------------------------- | ------ |
+| TC001   | Login        | Login with valid credentials | User redirected to dashboard | Pass   |
+| TC002   | Login        | Login with wrong password    | Error message displayed      | Pass   |
+| TC003   | Registration | Register new account         | Account created successfully | Pass   |
+| TC004   | Booking      | Book service                 | Booking saved successfully   | Pass   |
+| TC005   | Search       | Search plumber               | Matching services displayed  | Pass   |
+| TC006   | Admin        | Approve provider             | Provider status updated      | Pass   |
+| TC007   | Reviews      | Submit review                | Review displayed correctly   | Pass   |
+| TC008   | Dashboard    | Provider views bookings      | Booking list displayed       | Pass   |
+| TC009   | Profile      | Update user profile          | Profile updated successfully | Pass   |
+| TC010   | Provider     | Add new service              | Service added to provider list| Pass |
+| TC011   | Provider     | Accept booking               | Booking status changes to accepted | Pass |
+| TC012   | Provider     | Reject booking               | Booking status changes to rejected | Pass |
+| TC013   | Admin        | Delete user                  | User removed from list         | Pass |
+| TC014   | Docker       | Run application using Docker | Application starts in container| Pass |
+| TC015   | Security     | Access admin page as client  | Access denied or redirected    | Pass |
+
+
+# STEP 7 — Expected Results
+
+
+The system is expected to:
+- process user requests correctly
+- prevent invalid inputs
+- maintain secure authentication
+- display responsive interfaces
+- correctly manage bookings and reviews
+- allow administrators to manage providers and services
+
+
+# STEP 8 — Bug Reporting
+
+
+Any identified bugs are documented with:
+- bug description
+- affected module
+- severity level
+- expected behavior
+- actual behavior
+- resolution status
+
+
+# STEP 9 — Testing Responsibilities and Schedule
+
+| Activity | Responsible Person | Time |
+|---|---|---|
+| Unit Testing | Developer | During development |
+| Integration Testing | Developer | After module integration |
+| System Testing | Developer | Before deployment |
+| UI Testing | Developer/User | After frontend completion |
+| Final Review | Student | Before final submission |
+
+
+# STEP 10 — Conclusion
+
+
+The software testing process helps ensure that the Skill Connect platform operates correctly and satisfies user requirements. Through functional, integration, validation, and system testing, the application can achieve reliability, usability, and stability before deployment.
+
+
+
+
+
+
+
+
